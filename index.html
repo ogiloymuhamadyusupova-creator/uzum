@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+</head>
+<style>
+    .container {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .only_input::placeholder {
+        padding-left: 15px;
+    }
+
+    .only_input {
+        outline: none;
+    }
+
+    body {
+        position: relative;
+        height: 100%;
+    }
+
+    body {
+
+        font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+
+        margin: 0;
+        padding: 0;
+    }
+
+    .swiper {
+        width: 100%;
+        height: 100px;
+    }
+
+    .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .swiper-slide img {
+        display: block;
+        width: 1300px;
+        margin-top: 20px;
+        border-radius: 20px;
+        height: 100%;
+        object-fit: cover;
+    }
+</style>
+
+<body>
+    <div class="w-[100%] h-[30px] bg-[#F0F2F5]">
+        <nav class="w-[1300px] flex items-center justify-between container h-full">
+            <div class="flex items-center gap-2">
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Toshkent</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div>
+                    <span>Topshirish punkiti</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-[10px]">
+                <h1 class="text-[#7f4dff] font-semibold">Sotuvchi bolish</h1>
+                <h1 class="text-[#DEE0E5]">|</h1>
+                <h1 class="text-[#7f4dff] font-semibold">Topshirish punkitini ochish</h1>
+                <h1>Savol javob</h1>
+                <h1>Buyurtmalarim</h1>
+                <div>
+                    <img class="w-[20px] h-[20px] rounded-full"
+                        src="data:image/webp;base64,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"
+                        alt="">
+                </div>
+                <h1>O'zbekcha</h1>
+            </div>
+        </nav>
+    </div>
+
+
+    <div class="container flex items-center gap-[70px] w-[1300px] mt-[20px]">
+        <div>
+            <img class="w-[40px] h-[40px]"
+                src="data:image/webp;base64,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
+                     eBQfAvlRGczWmeStjtlhBxL8IrQxhRhTqHVPzG/QSdGFMEGVy/BpfGepqiSEtFl6oiigeA1hrVSf2QcslajRDaX+AFHGxYyxQHNsW7YjOiM/ZG92H+l963gxjd3SuOT7GZG7PrgCakZu0Mkts11x8O1SbDfmrmRrxoSzpBj1vEXmjFx+gdztedrRMcZXv1gA4zf3z1+p3eiz73+WnqQi4oEze1OZW3HzMcfxPt+GZu69vxQodqIIt1Vo+jkSMLgesBFv/YqiV8S+EB3yFd/94Us1cdwkD6H/Trqugb4Zv5RDbMFYypCvZR2ocWg2bt1BvWqUkI2GNU/Ajzb6ugl/kIJ3Oxv7tRtFn0Aa3S3BXCu1TdDkVHBaolZkhsWLHCPsg2hcZZGsOwDZedVq7yeK5IsaFfaL4za4HVC9Jyw8qpnazV32lK2fuaM38OFQ68m0m855PveFdLnvrrekjnwPgs1jibzL5H42TtZjbmB/+MFiVfNZgoPAhktLSfWkZhnyAfzJhgcS03woFE0vcAZh9PqnXhS2itfVUuWNagmhtNPRWJui24F4MgKn58iLsq5twDtkoja3GhAoHGfPNQQAAABUNJ3RWcRvzQUAqq39Lk8+9z6sYSHcTZin/X0ZnMk3mYAAAA=="
+                alt="">
+        </div>
+        <h1 class="text-[#7000FF] text-[23px] font-bold">Uzum market</h1>
+        <div class="flex gap-[30px]">
+            <button class="w-[120px] h-[40px] flex items-center justify-center rounded-[5px] bg-[#E5E5FF] gap-[5px]">
+                <i class="text-[#7f4dff] bi bi-collection"></i>
+                <span class="text-[#7f4dff] font-semibold">Katalog</span>
+            </button>
+            <input class=" only_input w-[506px] relative h- [40px] border-[1px] border-[#ebebec] rounded-[5px]"
+                type="text" placeholder="maxsulot va turkumlar izlash">
+            <button style="border-top-right-radius:5px; border-bottom-right-radius:5px;  "
+                class="w-[76px] h-[40px] absolute right-[560px] bg-[#edeff2]">
+                <i class="fa-solid fa-search"></i>
+
+                <button
+                    class=" margin-right-[10px] rounded-[5px] w-[89px] h-[40px] flex items-center justify-center gap-[5px] hover:bg-[#edeff2] ">
+                    <i class=" text-[] bi bi-person"></i>
+                    <span>Kirish</span>
+                    <button class=" w-[89px] h-[40px] flex items-center justify-center gap-[5px] hover:bg-[#edeff2] ">
+                        <i class=" text-[] bi bi-heart"></i>
+                        <span>Saralangan</span>
+                        <button
+                            class=" w-[89px] h-[40px] flex items-center justify-center gap-[5px] hover:bg-[#edeff2] ">
+                            <i class=" text-[] bi bi-bag"></i>
+                            <span>Savat</span>
+                        </button>
+                    </button>
+
+        </div>
+
+
+    </div>
+    <div class=" container flex justify-between">
+        <button class="	">
+            <span>yozgi kalleksiya</span>
+        </button>
+        <button class="	">
+            <span>sizning gozalligingiz</span>
+        </button>
+        <button class="	">
+            <span>hobbi va ijod</span>
+        </button>
+        <button class="	">
+            <span>smartfonlar</span>
+        </button>
+        <button class="	">
+            <span>dacha mavsumi</span>
+        </button>
+        <button class="	">
+            <span>mebel</span>
+        </button>
+        <button class="	">
+            <span>turizm, baliq ovi va ovchilik</span>
+        </button>
+        <button class="	">
+            <span>elektronika</span>
+        </button>
+        <button class="	">
+            <span>maishiy texnika</span>
+        </button>
+        <button class="	">
+            <span>yana</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+    </div>
+    <div class=" mySwiper">
+        <div class=" swiper-wrapper">
+            <div class="swiper-slide"><img src="rasm 1.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm2.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm3.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm4.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm5.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm6.png" alt=""></div>
+            <div class="swiper-slide"><img src="rasm7.png" alt=""></div>
+
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+    <div class=" container gap-[150px] mt-[20px] flex  ">
+
+        <button class=" flex w-[500px] h-[60px] bg-[#efefef] rounded-[16px] ">
+            <img class="w-[40px] h-[40px] mx-auto" src="onalAR.png" alt="">
+            <span class="mt-[15px]">Onalar va bolalar uchun</span>
+        </button>
+        <button class=" w-[500px] h-[60px] bg-[#efefef] rounded-[16px]">
+            <img class="w-[40px] h-[40px] mx-auto" src="yuklash.png" alt="">
+            <span>Bozordan arzon</span>
+        </button>
+        <button class=" w-[500px] h-[60px] bg-[#efefef] rounded-[16px]">
+            <img class="w-[40px] h-[40px] mx-auto" src="t-shirt.png" alt="">
+            <span>Zamonaviy bozor</span>
+        </button>
+        <button class=" w-[500px] h-[60px] bg-[#efefef] rounded-[16px]">
+            <img class="w-[40px] h-[40px] mx-auto" src="machine.png" alt="">
+            <span>Dacha massumi</span>
+        </button>
+    </div>
+    <h1 class=" container fw-[400]">Mahsulotlar <i class="fa-solid fa-chevron-down"></i></h1>
+    <div class="container flex gap-[30px]">
+        <div class="w-[300px] h-[500px] bg-[#edeff2]">
+<img src="" alt="">
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
